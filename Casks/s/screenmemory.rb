@@ -1,6 +1,6 @@
 cask "screenmemory" do
-  version "2.6.6"
-  sha256 "216b87f5568be7aac3b71f5676641d707ccbea3f4a72988088a3a7ca7691aefd"
+  version "2.7.1"
+  sha256 "6b6c230dea0d44f594d393e9adb766ae74f1d870965320daa4ca3a7f7d02ff25"
 
   url "https://f005.backblazeb2.com/file/screenmemory/ScreenMemory.#{version}.dmg"
   name "ScreenMemory"
