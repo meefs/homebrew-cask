@@ -1,6 +1,6 @@
 cask "sky" do
-  version "0.5.4"
-  sha256 "df92da3eb1b8aae6f578861487869f3c9f579544d1d0ea271a38d17f9e94d919"
+  version "0.5.5"
+  sha256 "57cf2b5eee0f694374f3efde616ad4ac4a1d576c9d164ddf1d7f8aa63e46f6d3"
 
   url "https://github.com/jcsalterego/Sky.app/releases/download/#{version}/Sky.#{version}.dmg"
   name "Sky"
