@@ -3,10 +3,10 @@ cask "folo" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.20.0"
-  sha256 arm:          "48e35bd0ad516165f6f5cead3a60ed8a2db9601a15d0e77c4e3968ffb6e969e2",
-         intel:        "c3656c349ebc56bdf1643fcf3b052b41fbb03f03292b525b7d4ac6c93c54711d",
-         x86_64_linux: "d6ea547d94a2da3a963b735fe4315832ff7da2775da5fef1df24b5b29f774e92"
+  version "1.21.0"
+  sha256 arm:          "0dee8eab7d02c2733c3070d4232e07a5a582b600d96f7e290ac3d8a20c2291d1",
+         intel:        "7b5e7bfc419153e28290db09560912b36c27cd526385120fef244b0a4bdbbb4c",
+         x86_64_linux: "201ad76852aceb180913ea3b81c0000c7a243b1022ebb0fdb40b77587c259498"
 
   on_macos do
     depends_on macos: :ventura
