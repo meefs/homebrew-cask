@@ -1,6 +1,6 @@
 cask "font-sarasa-gothic" do
-  version "1.0.44"
-  sha256 "8c7772154608e637184c1097e7e2c82a96cbf331d82541f82072fb532928ee41"
+  version "1.0.45"
+  sha256 "e36d0850ae6eaac5382ddf901ebe9a377388a506d4bb01de770beb3df032b6dd"
 
   url "https://github.com/be5invis/Sarasa-Gothic/releases/download/v#{version}/Sarasa-SuperTTC-#{version}.7z"
   name "Sarasa Gothic"
