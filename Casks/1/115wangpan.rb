@@ -1,6 +1,6 @@
 cask "115wangpan" do
-  version "1.1.1"
-  sha256 "d133b3f919dda564f4b0c72a2a9bac89cf6736de66bbe95f3b5a0fc851b8245e"
+  version "1.1.2"
+  sha256 "6457e67260c4fee6aa709796853a25a55357b54045904f93d62f421a25dd25ea"
 
   url "https://down.115.com/client/115wp/mac/115%E7%BD%91%E7%9B%98-#{version}-macos-universal.dmg"
   name "115wangpan"
