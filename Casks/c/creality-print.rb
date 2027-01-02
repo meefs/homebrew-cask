@@ -1,19 +1,16 @@
 cask "creality-print" do
-  arch arm: "arm64", intel: "x86_64"
-
-  version "7.3.3.6461"
-  sha256 arm:   "fdcf9b3ebf211d7f59fb9e30048994f2696a56b64afb19015c3e45de9e337dc3",
-         intel: "1f55a60a47e5c08d00d769932f4639166c16b1eaaeccc846089510f6b9092fa8"
+  version "8.0.0.7738"
+  sha256 "323decc9968cd1ac1b2911efa44f816a13813b76b94d1028a83a701adc69a6a0"
 
   release_tag = version.csv.second || version.major_minor_patch
-  url "https://github.com/CrealityOfficial/CrealityPrint/releases/download/v#{release_tag}/CrealityPrint-#{version.csv.first}-macx-#{arch}-Release.dmg"
+  url "https://github.com/CrealityOfficial/CrealityPrint/releases/download/v#{release_tag}/CrealityPrint-#{version.csv.first}-macx-universal-Release.dmg"
   name "Creality Print"
   desc "Slicer and cloud services for some Creality FDM 3D printers"
   homepage "https://www.creality.com/pages/download-software"
 
   livecheck do
     url :url
-    regex(%r{/v?(\d+(?:\.\d+)+)/Creality[._-]?Print[._-]v?(\d+(?:\.\d+)+)[._-]macx[._-]#{arch}[._-]Release\.dmg}i)
+    regex(%r{/v?(\d+(?:\.\d+)+)/CrealityPrint[._-]v?(\d+(?:\.\d+)+)[._-]macx[._-]universal[._-]Release\.dmg}i)
     strategy :github_latest do |json, regex|
       json["assets"]&.map do |asset|
         match = asset["browser_download_url"]&.match(regex)
